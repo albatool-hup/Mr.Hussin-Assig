@@ -1,2 +1,2 @@
-# Mr.Hussin-Assig
+# student mangment system
 python file 
